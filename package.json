@@ -1,0 +1,23 @@
+{
+  "name": "yeni-oyun",
+  "version": "1.0.0",
+  "description": "",
+  "main": "filmler eklemek.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gulsum-mehdiyeva/yeni-oyun-tas-kagit-makas.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/gulsum-mehdiyeva/yeni-oyun-tas-kagit-makas/issues"
+  },
+  "homepage": "https://github.com/gulsum-mehdiyeva/yeni-oyun-tas-kagit-makas#readme",
+  "dependencies": {
+    "prompt-sync": "^4.2.0"
+  }
+}

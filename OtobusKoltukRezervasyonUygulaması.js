@@ -6,7 +6,7 @@ if (neYapmakIstiyorsun === 1) {
     let rakam = kullanici - 1;
     if (rakam >= 0 && rakam <= 9) {
         if (seats[rakam] === "Boş") {
-            let sifreBelirle = Number(prompt("Bir sifre ekleyiniz:"));
+            let sifreBelirle = (prompt("Bir sifre ekleyiniz:"));
             seats[rakam] = "Dolu";
             sifre[rakam] = sifreBelirle;
             alert(`Koltuk rezervasyonunuz yapıldı. Sizin şifreniz: ${sifreBelirle}`);
